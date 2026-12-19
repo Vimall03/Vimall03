@@ -11,11 +11,11 @@ Two questions guide my work on real-time assistants. When should the assistant s
 
 ## Selected projects
 
-### [Meeting Intelligence](https://github.com/Vimall03/meeting-intelligence)
+### [Meeting Intelligence](https://github.com/Vimall03/meeting-intelligence) · Retired
 
-I built a Google Meet assistant that finds relevant files in Drive and Confluence, checks for existing Jira issues and drafts new tasks for approval. It uses separate thresholds for searching and drafting, and saves encrypted checkpoints so a replacement server can resume a session. The original demo cost about $0.33 per meeting hour in infrastructure and API calls.
+The hosted service is offline. My Google Meet assistant searched Drive, Confluence and Jira, then drafted tasks for approval. The offline demo shows when it chose to search, draft or stay silent. The original demo cost about $0.33 per meeting hour in infrastructure and API calls.
 
-[Decision evaluation](https://github.com/Vimall03/meeting-intelligence/blob/master/backend/jev_eval.py) · [Recovery tests](https://github.com/Vimall03/meeting-intelligence/blob/master/backend/tests/test_meeting_recovery.py) · [Backend test suite](https://github.com/Vimall03/meeting-intelligence/tree/master/backend/tests)
+[Offline demo](https://github.com/Vimall03/meeting-intelligence#when-should-an-assistant-stay-silent) · [Decision evaluation](https://github.com/Vimall03/meeting-intelligence/blob/master/backend/jev_eval.py) · [Recovery tests](https://github.com/Vimall03/meeting-intelligence/blob/master/backend/tests/test_meeting_recovery.py) · [Backend test suite](https://github.com/Vimall03/meeting-intelligence/tree/master/backend/tests)
 
 ### [Audio Analytics Pipeline](https://github.com/Vimall03/audio-analytics-pipeline)
 
@@ -23,7 +23,7 @@ A FastAPI service queues audio uploads in Redis so Celery workers can process th
 
 ### [SuperSync](https://github.com/Vimall03/SuperSync)
 
-A service that synchronizes Google Sheets with PostgreSQL or MySQL.
+A prototype that syncs Google Sheets edits with PostgreSQL using Apps Script and database notifications.
 
 ### [Alimento](https://github.com/Vimall03/Alimento)
 
