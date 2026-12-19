@@ -1,57 +1,41 @@
 <!-- Header -->
 ![](https://github.com/Vimall03/Portfolio-Template/blob/main/banner.png)<br>
 
-<img src="https://komarev.com/ghpvc/?username=vimall03&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Visits" />
+## Vimal Murali
 
-## About me
+**Backend engineering & applied AI** · Bengaluru, India · [LinkedIn](https://www.linkedin.com/in/vimall03/)
 
-- 🎓 I have completed my B.Tech from Vellore Institute of Technology.
-- 🔭 I'm a software engineer with expertise in JavaScript, MERN, C++, Python.
-- 🤖 I now also work with AI frameworks and tools such as LangChain, LangGraph, CrewAI, Agno, LangFlow, LlamaIndex.
-- 🗄️ Experienced with vector databases like Milvus and cloud infrastructure technologies including AWS CDK.
-- 📚 I hold certifications in AWS Cloud Practitioner and AWS AI Practitioner, demonstrating my commitment to continuous learning.
-- 🔥 I've completed impactful projects in full-stack development, AI, and data analysis.
-- 🎧 Active in hackathons, open-source contributions, and music production during free time.
+I build backend services for AI applications at App Mastery. My work spans document retrieval, proposal generation and event-driven services on AWS.
 
-### ⚡ Skills
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,html,css,react,mongodb,php,nodejs,express,py" />
-  </a>
-</p>
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,cpp" />
-  </a>
-</p>
+Two questions guide my work on real-time assistants. When should the assistant stay silent? If a server fails halfway through a meeting, how can another one pick up where it left off?
 
-### 🛠️ Tools & Technologies
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,aws,vscode,devto,figma,bootstrap,tailwind,cdk" />
-  </a>
-</p>
+## Selected projects
 
-<!--- 
-### 🌐 Open Source Achievements
-<div>
-  <a href="https://holopin.me/vimalll03">
-    <img src="https://assets.holopin.io/eyJidWNrZXQiOiJob2xvcGluLWFzc2V0cyIsImtleSI6ImFzc2V0cy9jbGFqeHF4eTUwNDMzMDhqc3k3bXp1NmlwIiwiZWRpdHMiOnsicm90YXRlIjpudWxsfX0=" alt="" width="100" height="100">
-    <img src="https://assets.holopin.io/hf2024levels/level1-sloth-code-0-0-0-0.webp" alt="level1 badge" width="100" height="100">
-    <img src="https://assets.holopin.io/hf2024levels/level2-sloth-code-0-0-0-0.webp" alt="level2 badge" width="100" height="100">
-    <img src="https://assets.holopin.io/hf2024levels/level3-sloth-code-0-0-0-0.webp" alt="level3 badge" width="100" height="100">
-    <img src="https://assets.holopin.io/hf2024levels/level4-sloth-code-0-0-0-0.webp" alt="level4 badge" width="100" height="100">
-  </a>
-</div> 
--->
+### [Meeting Intelligence](https://github.com/Vimall03/meeting-intelligence)
 
-### 📞 Contact me
-<p>
-  <a href="https://linktr.ee/vimall03">
-    <img src="https://skillicons.dev/icons?i=linkedin,gmail" />
-  </a>
-</p>
+I built a Google Meet assistant that finds relevant files in Drive and Confluence, checks for existing Jira issues and drafts new tasks for approval. It uses separate thresholds for searching and drafting, and saves encrypted checkpoints so a replacement server can resume a session. The original demo cost about $0.33 per meeting hour in infrastructure and API calls.
 
-<p>
-  <em>Special thanks to all the mentors, colleagues, and the open-source community for their support and inspiration.</em>
-</p>
+[Decision evaluation](https://github.com/Vimall03/meeting-intelligence/blob/master/backend/jev_eval.py) · [Recovery tests](https://github.com/Vimall03/meeting-intelligence/blob/master/backend/tests/test_meeting_recovery.py) · [Backend test suite](https://github.com/Vimall03/meeting-intelligence/tree/master/backend/tests)
+
+### [Audio Analytics Pipeline](https://github.com/Vimall03/audio-analytics-pipeline)
+
+A FastAPI service queues audio uploads in Redis so Celery workers can process them asynchronously. Deepgram identifies speakers, RoBERTa classifies sentiment and PostgreSQL stores the transcript segments and timestamps.
+
+### [SuperSync](https://github.com/Vimall03/SuperSync)
+
+A service that synchronizes Google Sheets with PostgreSQL or MySQL.
+
+### [Alimento](https://github.com/Vimall03/Alimento)
+
+An open-source PHP and MySQL platform connecting home chefs with customers. I served as project administrator during GirlScript Summer of Code Extended 2024.
+
+## Tools I use
+
+| Area | Technologies |
+| --- | --- |
+| Backend | Python, TypeScript, SQL, FastAPI, Flask, Celery, WebSockets |
+| Retrieval | Milvus, LlamaIndex, LangChain |
+| Data | PostgreSQL, Redis, DynamoDB, MongoDB |
+| Infrastructure | AWS CDK, Lambda, SQS, Docker, GitHub Actions |
+
+I hold the AWS Certified AI Practitioner and AWS Certified Cloud Practitioner certifications. Outside work, I enjoy music production and hackathons.
